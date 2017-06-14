@@ -1,15 +1,19 @@
-## on Linux
-
+## Preparation
+### Ubuntu 16
 ```
-virtualenv --no-site-packages sandbox
-source sandbox/bin/activate
-pip install --upgrade pip
-git clone git://github.com/buildbot/buildbot.git src
-cd src
-pip install -e master
-pip install -e worker
-# for building docs
-pip install buildbot[docs]
+sudo aptitude install libffi-dev libssl-dev
+```
 
+### CentOS 7
+```
+sudo yum install libffi-devel openssl-devel
+```
+
+### Let's party
+```
+git clone https://github.com/buildbot/buildbot
+cd buildbot
+make virtualenv
+. .venv/bin/activate
 make docs
 ```
