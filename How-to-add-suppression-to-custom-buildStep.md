@@ -1,4 +1,4 @@
-```
+```python
 class CompileCore(steps.Compile):
   suppressions = [
     [ None, ".* Warning: Linking the executable .* against .*", None, None ],
