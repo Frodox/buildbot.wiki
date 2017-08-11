@@ -1,6 +1,9 @@
 ## Preparation
 ### Ubuntu 16
 ```
+# for virtualenv
+sudo aptitude install build-essential python-dev libenchant-dev python-virtualenv
+# for docs
 sudo aptitude install libffi-dev libssl-dev
 ```
 
